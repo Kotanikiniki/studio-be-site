@@ -1000,7 +1000,7 @@ select.fmfield option { background: #0e0e11; color: var(--ink); }
     --kv-w: 175vw;
     --kv-h: calc(var(--kv-w) * 9 / 16);
     /* 動画の帯＋伝承名（約160px）のまとまりを、ヘッダーとマーキーの間で縦中央に */
-    --kv-top: max(calc(var(--head-h) + 36px), calc((100svh + var(--head-h) - 46px - var(--kv-h) - 160px) / 2));
+    --kv-top: max(calc(var(--head-h) + 36px), calc((100vh + var(--head-h) - 46px - var(--kv-h) - 160px) / 2));
     align-items: start;
     padding-top: calc(var(--kv-top) + var(--kv-h) - 8px);
     padding-bottom: 92px;
@@ -1030,4 +1030,13 @@ select.fmfield option { background: #0e0e11; color: var(--ink); }
 @media (max-width: 480px) {
   .foot__nav { width: 100%; justify-content: space-between; gap: 12px 0; }
   .foot__nav a { letter-spacing: .14em; font-size: 11px; }
+}
+
+/* 伝承名の箱が画面幅を超えて右にずれないように（中身が長くても幅は親に合わせる） */
+.hero__stage, .hero__legend { width: 100%; max-width: 100%; min-width: 0; }
+.hero__lgloss { max-width: min(34em, 100%); box-sizing: border-box; }
+@supports (height: 100svh) {
+  @media (max-width: 760px) and (orientation: portrait) {
+    .hero { --kv-top: max(calc(var(--head-h) + 36px), calc((100svh + var(--head-h) - 46px - var(--kv-h) - 160px) / 2)); }
+  }
 }

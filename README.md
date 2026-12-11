@@ -138,3 +138,7 @@ GitHub Pages なら、リポジトリに push して Pages を有効にするだ
 - **フォーム** … ページ遷移せずに送信し、その場で結果を表示（fetch + Formspree JSON API）
 
 `prefers-reduced-motion: reduce` を設定している環境では、これらのアニメーションはすべて自動で無効になります。
+
+## CSS / JS を更新したとき
+スマホ（特に LINE などのアプリ内ブラウザ）は古いファイルを覚えていることがあるので、
+各 HTML の `style.css?v=…` `data.js?v=…` `main.js?v=…` の数字を新しくしてください（日時など何でもOK）。
