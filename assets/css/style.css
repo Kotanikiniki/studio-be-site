@@ -990,3 +990,44 @@ select.fmfield option { background: #0e0e11; color: var(--ink); }
 /* 英字のスタジオ名（Studio B.E.）用に字間を調整 */
 .brand__jp { letter-spacing: .12em; white-space: nowrap; }
 .loader__word { letter-spacing: .5em; text-indent: .5em; }
+
+/* ---------- 9c. KV スマホ縦画面 ----------
+   動画は 16:9 なので、縦画面で全面 cover にすると横幅の 1/4 しか映らない。
+   動画の外側はもともと真っ黒なので、横幅 160% の帯として上寄りに置き、
+   上下をグラデーションで黒に溶かす。伝承名はその帯の下に出す。 */
+@media (max-width: 760px) and (orientation: portrait) {
+  .hero {
+    --kv-w: 175vw;
+    --kv-h: calc(var(--kv-w) * 9 / 16);
+    /* 動画の帯＋伝承名（約160px）のまとまりを、ヘッダーとマーキーの間で縦中央に */
+    --kv-top: max(calc(var(--head-h) + 36px), calc((100svh + var(--head-h) - 46px - var(--kv-h) - 160px) / 2));
+    align-items: start;
+    padding-top: calc(var(--kv-top) + var(--kv-h) - 8px);
+    padding-bottom: 92px;
+  }
+  .kv__video {
+    inset: auto; top: var(--kv-top); left: -44.5vw;
+    width: var(--kv-w); height: var(--kv-h);
+    object-fit: cover; object-position: 50% 50%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 84%, transparent 100%);
+            mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 84%, transparent 100%);
+  }
+  .kv__shade {
+    background: radial-gradient(120% 60% at 50% 30%, transparent 50%, rgba(0,0,0,.6) 100%);
+  }
+  .kv__osd--tl, .kv__osd--tr { top: calc(var(--head-h) + 22px); }
+  .kv__c--tl, .kv__c--tr { top: calc(var(--head-h) + 8px); }
+  .hero__ghost { display: none; }
+  .hero__lname { font-size: clamp(34px, 11.5vw, 52px); }
+  .hero__file { font-size: 10px; letter-spacing: .18em; gap: .3em 1em; }
+  .hero__lgloss { font-size: 12.5px; letter-spacing: .08em; }
+}
+
+/* スマホメニュー: ヘッダー（ロゴと閉じるボタン）をメニューの上に残す／日本語は英字の下に */
+.drawer { z-index: 7900; }
+.drawer__en, .drawer__jp { display: block; }
+.drawer__jp { margin-top: 6px; }
+@media (max-width: 480px) {
+  .foot__nav { width: 100%; justify-content: space-between; gap: 12px 0; }
+  .foot__nav a { letter-spacing: .14em; font-size: 11px; }
+}

@@ -312,8 +312,18 @@
     $('[data-l-total]', box).textContent = String(LEGENDS.length).padStart(2, '0');
     let i = 0;
 
+    // 伝承名が画面幅からはみ出すときだけ、文字を縮めて1行に収める
+    const fit = () => {
+      nameEl.style.fontSize = '';
+      const max = (box.closest('.hero__inner') || box).clientWidth - 8, w = nameEl.scrollWidth;
+      if (w > max) nameEl.style.fontSize = (parseFloat(getComputedStyle(nameEl).fontSize) * max / w) + 'px';
+    };
+    addEventListener('resize', fit);
+    if (document.fonts) document.fonts.ready.then(fit);
+
     const show = (L) => {
       nameEl.textContent = L.name; nameEl.dataset.text = L.name; nameEl.lang = L.lang;
+      fit();
       glossEl.textContent = L.gloss;
       noEl.textContent = String(i + 1).padStart(2, '0');
       placeEl.dataset.final = L.place;
