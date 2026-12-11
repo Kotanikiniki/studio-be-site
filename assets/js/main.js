@@ -553,7 +553,7 @@
           } else {
             const j = await res.json().catch(() => ({}));
             const detail = (j.errors || []).map(x => x.message).join(' / ');
-            show(false, '送信できませんでした。' + (detail || 'お手数ですが kokuzousha.official@gmail.com へ直接ご連絡ください。'));
+            show(false, '送信できませんでした。' + (detail || 'お手数ですが info@blackelephantstudio.com へ直接ご連絡ください。'));
           }
         } catch (err) {
           show(false, '通信に失敗しました。電波状況をご確認のうえ、もう一度お試しください。');

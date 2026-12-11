@@ -62,7 +62,7 @@
 
 `CONTACT` を編集してください。現在の設定は以下です。
 
-- メール … `kokuzousha.official@gmail.com`
+- メール … `info@blackelephantstudio.com`
 - X … [@kokuzousha](https://x.com/kokuzousha)
 
 Steam ストアページなどを増やす場合は `links` に `{ label, handle, url }` を追記してください。

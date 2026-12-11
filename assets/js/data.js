@@ -75,7 +75,7 @@ const FORMS = {
 };
 
 const CONTACT = {
-  mail: 'kokuzousha.official@gmail.com',
+  mail: 'info@blackelephantstudio.com',
   links: [
     { label: 'X (Twitter)', handle: '@kokuzousha', url: 'https://x.com/kokuzousha' }
   ]
