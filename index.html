@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio B.E. — Black Elephant｜世界の伝承をホラーゲームに</title>
+<meta name="description" content="Studio B.E.（Black Elephant）は、世界各地に残るローカルなホラー伝承をゲームとして届けるインディーゲームスタジオです。公開作品とお知らせを掲載しています。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio B.E. — Black Elephant">
+<meta property="og:description" content="A strange world, right next to yours. ／ 世界のローカルなホラー伝承を、ゲームに。">
+<meta property="og:image" content="https://blackelephantstudio.com/assets/img/og.png">
+<meta property="og:url" content="https://blackelephantstudio.com/">
+<meta property="og:site_name" content="Studio B.E.">
+<link rel="canonical" href="https://blackelephantstudio.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;500;700&family=Saira+Semi+Condensed:wght@400;500;600;700&family=Shippori+Mincho+B1:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" as="image" href="assets/img/kv/poster.jpg" fetchpriority="high">
+</head>
+<body>
+
+<!-- ローディング -->
+<div class="loader">
+  <div class="loader__inner">
+    <div class="loader__ring">
+      <canvas class="loader__arc" width="640" height="640" aria-hidden="true"></canvas>
+      <img class="loader__mark" src="assets/img/be-mark.png" alt="">
+    </div>
+    <p class="loader__word glitch" data-text="STUDIO B.E.">STUDIO B.E.</p>
+    <p class="loader__sub">Black Elephant</p>
+  </div>
+  <p class="loader__num"><span>000</span></p>
+  <p class="loader__state">SEARCHING<span class="loader__dots">...</span></p>
+  <div class="loader__flash"></div>
+</div>
+<div class="veil"></div>
+
+<!-- 画面効果 -->
+<canvas class="fx-grain" aria-hidden="true"></canvas>
+<div class="fx-scan" aria-hidden="true"></div>
+<div class="fx-vignette" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- ヘッダー -->
+<header class="head">
+  <a class="brand" href="index.html">
+    <img class="brand__mark" src="assets/img/be-mark.png" alt="">
+    <span class="brand__txt">
+      <span class="brand__jp">Studio B.E.</span>
+      <span class="brand__en">Black Elephant</span>
+    </span>
+  </a>
+  <nav class="nav">
+    <a class="nav__a" href="index.html" aria-current="page"><span class="nav__en">Home</span><span class="nav__jp">ホーム</span></a>
+    <a class="nav__a" href="about.html"><span class="nav__en">About</span><span class="nav__jp">スタジオ</span></a>
+    <a class="nav__a" href="works.html"><span class="nav__en">Works</span><span class="nav__jp">公開作品</span></a>
+    <a class="nav__a" href="news.html"><span class="nav__en">News</span><span class="nav__jp">お知らせ</span></a>
+    <a class="nav__a" href="contact.html"><span class="nav__en">Contact</span><span class="nav__jp">連絡先</span></a>
+  </nav>
+  <button class="burger" aria-label="メニュー" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<!-- モバイルメニュー -->
+<div class="drawer">
+  <ul class="drawer__list">
+    <li><a href="index.html" style="--i:0"><span class="drawer__en">Home</span><span class="drawer__jp">ホーム</span></a></li>
+    <li><a href="about.html" style="--i:1"><span class="drawer__en">About</span><span class="drawer__jp">スタジオについて</span></a></li>
+    <li><a href="works.html" style="--i:2"><span class="drawer__en">Works</span><span class="drawer__jp">公開作品</span></a></li>
+    <li><a href="news.html" style="--i:3"><span class="drawer__en">News</span><span class="drawer__jp">お知らせ</span></a></li>
+    <li><a href="contact.html" style="--i:4"><span class="drawer__en">Contact</span><span class="drawer__jp">連絡先</span></a></li>
+  </ul>
+</div>
+
+<!-- サイドレール -->
+<div class="rail rail--l" aria-hidden="true"><span class="rail__txt">Black Elephant Studio</span></div>
+<div class="rail rail--r" aria-hidden="true">
+  <div class="rail__line"><i></i></div>
+  <span class="rail__txt"><span data-progress>000</span> ％</span>
+</div>
+
+<div class="site">
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="kv" aria-hidden="true">
+      <video class="kv__video" src="assets/video/kv.mp4" poster="assets/img/kv/poster.jpg" muted playsinline autoplay loop preload="auto"></video>
+      <div class="kv__scan"></div>
+      <div class="kv__track"></div>
+      <div class="kv__shade"></div>
+      <span class="kv__c kv__c--tl"></span><span class="kv__c kv__c--tr"></span>
+      <span class="kv__c kv__c--bl"></span><span class="kv__c kv__c--br"></span>
+      <p class="kv__osd kv__osd--tl"><i class="kv__rec"></i>REC</p>
+      <p class="kv__osd kv__osd--tr" data-kv-tc>00:00:00:00</p>
+      <p class="kv__osd kv__osd--bl">CAM&#8209;01&nbsp;&nbsp;SP</p>
+    </div>
+    <div class="hero__spot"></div>
+
+    <div class="hero__inner">
+      <div class="hero__stage">
+        <p class="hero__ghost" aria-hidden="true">Black Elephant</p>
+        <div class="hero__legend" data-legends aria-live="off">
+          <p class="hero__file">
+            <span class="hero__file-no">LEGEND <b data-l-no>01</b> / <span data-l-total>08</span></span>
+            <span data-l-place>MEXICO — 19.43°N 99.13°W</span>
+          </p>
+          <p class="hero__lname glitch" data-l-name data-text="La Llorona" lang="es">La Llorona</p>
+          <p class="hero__lgloss" data-l-gloss>泣く女 ── 夜の川辺で、わが子を探しつづける</p>
+        </div>
+      </div>
+      <h1 class="sr-only">Studio B.E. — Black Elephant｜世界のローカルなホラー伝承をゲームに</h1>
+    </div>
+
+    <p class="hero__sub">
+      <b>INDIE HORROR GAME STUDIO</b>
+      Studio B.E. は、世界各地に残るローカルなホラー伝承を、ゲームとして届けるスタジオです。
+    </p>
+    <span class="scroll-cue">Scroll</span>
+
+
+    <div class="marquee">
+      <div class="marquee__row" data-speed=".5">
+        <span>Studio B.E. <i>✚</i> Black Elephant <i>✚</i> Indie Horror Game Studio <i>✚</i> A strange world, right next to yours <i>✚</i> Folklore from around the world <i>✚</i> </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title"><span class="en" data-scramble data-glitch data-text="About">About</span><span class="jp">Studio B.E. について</span></h2>
+        <span class="sec-rule"><i></i></span>
+      </div>
+
+      <div class="about">
+        <div>
+          <p class="about__lead" data-reveal>
+            その土地では、<br>誰もが<em>知っている</em>。
+          </p>
+          <div class="about__body" data-reveal style="--i:1">
+            <p>Studio B.E.（スタジオ・ビーイー／Black Elephant）は、世界各地の言い伝えや伝承をもとに、ホラーゲームをつくっているスタジオです。</p>
+            <p>どの国にも、その土地で昔から語り継がれてきた怖い話があります。地元の人にはおなじみでも、国の外ではほとんど知られていない話です。ゲームにすれば、言葉や国境をこえて、世界中の人に遊んでもらえます。</p>
+            <p>ゲームをきっかけに、その話が生まれた土地に興味を持つ人が少しでも増えたらうれしい。そう思ってつくっています。主人公は毎回ひとりの日本人で、旅行や仕事で訪れた国で、その土地の怪異に巻き込まれていきます。</p>
+          </div>
+        </div>
+
+        <figure class="about__figure" data-reveal="clip" style="--i:2">
+          <div class="about__frame">
+            <img src="assets/img/be-logo-paper.png" alt="Studio B.E.（Black Elephant）のロゴ">
+          </div>
+          <figcaption class="about__cap">Studio B.E. — Black Elephant</figcaption>
+        </figure>
+      </div>
+
+      <div class="makes-head" data-reveal>
+        <span class="makes-head__en">What we make</span>
+        <span class="makes-head__jp">つくっているホラー</span>
+      </div>
+      <div class="makes">
+        <div class="makes__i" data-reveal style="--i:0">
+          <p class="makes__n">01</p>
+          <div>
+            <h3 class="makes__t">世界の土着ホラー</h3>
+            <p class="makes__en">World Folk Horror</p>
+          </div>
+          <p class="makes__d">村の掟や祭り、忌み名、言い伝え。世界的に有名な怪物よりも、その土地で実際に語り継がれてきた話を題材にしています。</p>
+        </div>
+        <div class="makes__i" data-reveal style="--i:1">
+          <p class="makes__n">02</p>
+          <div>
+            <h3 class="makes__t">異国のよそ者</h3>
+            <p class="makes__en">A Stranger Abroad</p>
+          </div>
+          <p class="makes__d">主人公はいつも、日本から来たひとり。言葉も習わしも知らないまま踏み込んでしまうことが、恐怖の入口です。戦えません。逃げるか、隠れるか、見てしまうか。</p>
+        </div>
+        <div class="makes__i" data-reveal style="--i:2">
+          <p class="makes__n">03</p>
+          <div>
+            <h3 class="makes__t">静かな恐怖</h3>
+            <p class="makes__en">Quiet Dread</p>
+          </div>
+          <p class="makes__d">大きな音で飛び上がらせる演出はほとんど使いません。音が消えたときがいちばんこわい、という作り方をしています。</p>
+        </div>
+        <div class="makes__i" data-reveal style="--i:3">
+          <p class="makes__n">04</p>
+          <div>
+            <h3 class="makes__t">30分から2時間</h3>
+            <p class="makes__en">Short Form</p>
+          </div>
+          <p class="makes__d">一晩で終わる長さでつくります。終わったあと、しばらく引きずるくらいがちょうどいいと思っています。</p>
+        </div>
+      </div>
+      <div class="nomakes" data-reveal>
+        <span class="nomakes__l">つくらないもの</span>
+        <ul>
+          <li>過度なグロ表現</li>
+          <li>連続するジャンプスケア</li>
+          <li>説明しすぎるエンディング</li>
+          <li>理不尽な即死ゲー</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee--red">
+    <div class="marquee__row" data-dir="right" data-speed=".38">
+      <span>A strange world, right next to yours <i>✚</i> </span>
+    </div>
+  </div>
+
+  <!-- ================= WORKS ================= -->
+  <section class="sec" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title"><span class="en" data-scramble data-glitch data-text="Works">Works</span><span class="jp">公開作品一覧</span></h2>
+        <span class="sec-rule"><i></i></span>
+      </div>
+      <div class="works" data-render="works" data-limit="4"></div>
+      <p class="more-wrap"><a class="more" href="works.html"><span>View all works</span><i>→</i></a></p>
+    </div>
+  </section>
+
+  <!-- ================= NEWS ================= -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title"><span class="en" data-scramble data-glitch data-text="News">News</span><span class="jp">お知らせ</span></h2>
+        <span class="sec-rule"><i></i></span>
+      </div>
+      <ul class="news" data-render="news" data-limit="4"></ul>
+      <p class="more-wrap"><a class="more" href="news.html"><span>View all news</span><i>→</i></a></p>
+    </div>
+  </section>
+
+  <!-- ================= STREAMS ================= -->
+  <section class="sec" id="streams" data-section="streams">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title"><span class="en" data-scramble data-glitch data-text="Streams">Streams</span><span class="jp">実況・配信</span></h2>
+        <span class="sec-rule"><i></i></span>
+      </div>
+      <div class="streams" data-render="streams"></div>
+      <p class="streams-note" data-reveal>
+        実況・配信は収益化を含めて自由です。遊んでくださった動画は、見つけしだいここで紹介させてください。
+        「載せてほしい」「載せないでほしい」どちらも <a href="https://x.com/kokuzousha" target="_blank" rel="noopener">X (@kokuzousha)</a> までご連絡ください。
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="sec" id="contact">
+    <div class="wrap contact">
+      <div class="sec-head" style="justify-content:center">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title"><span class="en" data-scramble data-glitch data-text="Contact">Contact</span><span class="jp">おといあわせ</span></h2>
+      </div>
+      <p style="color:var(--ink-dim);font-size:14px" data-reveal>
+        ご感想、実況・配信について、スポンサー・協賛のご相談まで。<br>いただいたメッセージには、できるだけお返事します。
+      </p>
+      <p class="more-wrap" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap" data-reveal>
+        <a class="more" href="contact.html"><span>お問い合わせフォーム</span><i>→</i></a>
+        <a class="more" href="contact.html#sponsor"><span>スポンサー・協賛のご相談</span><i>→</i></a>
+      </p>
+      <a class="contact__mail" data-render="mail" href="#" style="margin-top:46px">—</a>
+      <ul class="sns" data-render="sns"></ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <a href="index.html"><img class="foot__badge" src="assets/img/be-badge.png" alt="Studio B.E."></a>
+      <nav class="foot__nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="works.html">Works</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="foot__bot">
+      <span>&copy; <span data-year>2026</span> Studio B.E. — Black Elephant</span>
+      <span>A strange world, right next to yours</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
